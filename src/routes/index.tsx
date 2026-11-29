@@ -6,9 +6,9 @@ import { Code2, Menu, X, Layout, Braces, Atom, Users, Award, Clock, Mail, MapPin
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "CodeCraft Academy — Learn Web Development" },
+      { title: "Azhar Web Academy — Learn Web Development" },
       { name: "description", content: "Hands-on courses in HTML, CSS, JavaScript and React for aspiring web developers." },
-      { property: "og:title", content: "CodeCraft Academy — Learn Web Development" },
+      { property: "og:title", content: "Azhar Web Academy — Learn Web Development" },
       { property: "og:description", content: "Hands-on courses in HTML, CSS, JavaScript and React for aspiring web developers." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -64,7 +64,7 @@ function Index() {
       <header className="sticky top-0 z-50 border-b border-primary-foreground/10 bg-navy-deep/90 text-primary-foreground backdrop-blur-md">
         <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
           <a href="#home" className="flex items-center gap-2 text-lg font-bold">
-            <Code2 className="h-6 w-6 text-sky" /> CodeCraft
+            <Code2 className="h-6 w-6 text-sky" /> Azhar Web Academy
           </a>
           <ul className="hidden items-center gap-8 text-sm md:flex">
             {links.map((l) => (
@@ -142,7 +142,7 @@ function Index() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-widest text-primary">About us</p>
             <h2 className="mt-3 text-3xl font-bold md:text-4xl">Teaching code the way it's used in the real world</h2>
-            <p className="mt-5 text-muted-foreground">CodeCraft Academy was founded by working developers who believe the best way to learn is by building. Our courses combine short lessons, hands-on projects and friendly mentors so you gain skills employers actually want.</p>
+            <p className="mt-5 text-muted-foreground">Azhar Web Academy was founded by working developers who believe the best way to learn is by building. Our courses combine short lessons, hands-on projects and friendly mentors so you gain skills employers actually want.</p>
           </div>
           <div className="grid grid-cols-3 gap-4">
             {[{ i: Users, n: "5,000+", t: "Students" }, { i: Award, n: "95%", t: "Satisfaction" }, { i: Clock, n: "24/7", t: "Access" }].map((s) => (
@@ -163,7 +163,7 @@ function Index() {
             <h2 className="mt-3 text-3xl font-bold md:text-4xl">Have a question? Let's talk.</h2>
             <p className="mt-4 text-muted-foreground">Send us a message and our team will get back to you within one business day.</p>
             <ul className="mt-8 space-y-4 text-sm">
-              <li className="flex items-center gap-3"><Mail className="h-5 w-5 text-primary" /> hello@codecraft.academy</li>
+              <li className="flex items-center gap-3"><Mail className="h-5 w-5 text-primary" /> hello@azharweb.academy</li>
               <li className="flex items-center gap-3"><Phone className="h-5 w-5 text-primary" /> +1 (555) 123-4567</li>
               <li className="flex items-center gap-3"><MapPin className="h-5 w-5 text-primary" /> Online, worldwide</li>
             </ul>
@@ -189,9 +189,12 @@ function Index() {
 
       <footer className="bg-navy-deep text-primary-foreground/70">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-10 text-sm md:flex-row">
-          <a href="#home" className="flex items-center gap-2 font-bold text-primary-foreground"><Code2 className="h-5 w-5 text-sky" /> CodeCraft Academy</a>
+          <a href="#home" className="flex items-center gap-2 font-bold text-primary-foreground"><Code2 className="h-5 w-5 text-sky" /> Azhar Web Academy</a>
           <ul className="flex gap-6">{links.map((l) => <li key={l.href}><a href={l.href} className="hover:text-sky">{l.label}</a></li>)}</ul>
-          <p>© {new Date().getFullYear()} CodeCraft Academy</p>
+          <div className="text-center md:text-right">
+            <p>© {new Date().getFullYear()} Azhar Web Academy</p>
+            <p className="mt-1 text-xs text-primary-foreground/50">Created by Azhar Ali</p>
+          </div>
         </div>
       </footer>
     </div>
